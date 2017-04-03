@@ -1,4 +1,4 @@
-Welcome to the BattleshipGame wiki!
+## Welcome to the BattleshipGame wiki!
 
 # 1. Functional Issues
 
