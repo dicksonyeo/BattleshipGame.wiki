@@ -46,14 +46,22 @@
 
 ## 4. VB code to C# code Conversion Tools
 
+Telerik Code Converter by progress allow users to copy their copy and page it on the website and initialize their codes to convert from C# to VB and vice versa.
 
-***
+DeveloperFusion, allows user to convert from C# to VB and vice versa, and many other conversion that provided to the user free online.
+
+Code Translator: Code Translation from VB.NET <-> C# <-> Typescript <-> Java, similar like many other tools provided in the website.
+
+We decided to use Carlosag.net’s code translator which is similar to other tools convertor but Carlosag.net’s code translator is better due to the code translator website allowed user to upload their code file to the website.
 
 
 ## 5. Codings Standards to be Used
 
+Coding Standards and Code Reviews
+A comprehensive coding standard encompasses all aspects of code construction and, while developers should exercise prudence in its implementation, it should be closely followed. Completed source code should reflect a harmonized style, as if a single developer wrote the code in one session. At the inception of a software project, establish a coding standard to ensure that all developers on the project are working in concert. When the software project will incorporate existing source code, or when performing maintenance upon an existing software system, the coding standard should state how to deal with the existing code base.
+Although the primary purpose for conducting code reviews throughout the development life cycle is to identify defects in the code, the reviews can also be used to enforce coding standards in a uniform manner. Adherence to a coding standard can only be feasible when followed throughout the software project from inception to completion. It is not practical, nor is it prudent, to impose a coding standard after the fact.
 
-***
+
 
 
 ## 6. TODO, BUG or FIXME Comments
@@ -70,4 +78,11 @@
 
 ## 8. Tracking Extension Ideas and New features
 
+Ideas and Features
+1. Timer feature, having a time limit to the players.
+2. Multiplayer online feature, make available online connecting to other players.
+3. Multiple visuals for ships.
+4. An indication to show the player’s shot.
+5. A summary board to show the players which ships had been destroyed.
+6. Difference colour for each ships.
 
