@@ -24,6 +24,83 @@
 
 ## 2. Files and Descriptions
 
+1. DeploymentController.vb
+- Controls the player's actions during the deployment phase by handling user input for Deployment phase.
+
+2. DiscoveryController.vb
+- Handles input for the Discovery phase. 
+
+3. EndingGameController.vb
+- Manage interaction at the end of the game as it draws the end game screen, shows the win or lose state and allows player to access to the end game phase.
+
+4. GameController.vb
+- Controls the whole game by putting everything together.
+
+5. GameLogic.vb
+- Opens and loads resources of the project.
+
+6. GameResources.vb
+- Locates the game resources.
+
+7. GameState.vb
+- Shows the state of the gameplay and the actions to player.
+
+8. HighScoreController.vb
+- Controls, displays and collects high score data.
+
+9. MenuController.vb
+- Controls the menu of the game.
+
+10. UtilityFunctions.vb
+- Manages the different interactions of the mouse.
+
+11. AIHardPlayer.vb
+- Handles the coding for the AI with high intelligent and theory.
+
+12. AIMediumPlayer.vb
+- Handles the coding for the AI with medium intelligent and theory.
+
+13. AIOption.vb
+- Displays different AI levels to player for selection.
+
+14. AIPlayer.vb
+- Handles the coding for the AI with low intelligent and theory.
+
+15. AttackResult.vb
+- Handles the result when player make an attack move.
+
+16. BattleShipsGame.vb
+- Controls and load every coding in the Model folder.
+
+17. Direction.vb
+- An enumeration of directions.
+
+18. ISeaGrid.vb
+- Handles the coding for the interface of their opponent's game grid.
+
+19. Player.vb
+- Handles the interactions and moves player can make.
+
+20. ResultOfAttack.vb
+- An enumeration of attack results.
+
+21. SeaGrid.vb
+- Handles the coding for the interface of the grid of the game which player can make moves on.
+
+22. SeaGridAdapter.vb
+- Manages the coding for when the game needs to change between interfaces of the game grid.
+
+23. Ship.vb
+- Handles the coding for both player and AI's ships.
+
+24. ShipName.vb
+- An enumeration of ship names.
+
+25. Tile.vb
+- Handles the coding for each tile in the grid.
+
+26. TileView.vb
+- - An enumeration of each tile view.
 
 ***
 
