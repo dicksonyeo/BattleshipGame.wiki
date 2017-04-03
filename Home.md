@@ -142,6 +142,11 @@ Although the primary purpose for conducting code reviews throughout the developm
 
 ## 6. TODO, BUG or FIXME Comments
 
+Obvious comments can be found in the following files:
+- DeploymentController.vb
+- GameController.vb
+- MenuController.vb
+- UtilityFunctions.vb
 
 ***
 
