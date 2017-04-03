@@ -1,47 +1,47 @@
-## Welcome to the BattleshipGame wiki!
+# Welcome to the BattleshipGame wiki!
 
-# 1. Functional Issues
-
-
-***
-
-
-# 2. Files and Descriptions
+## 1. Functional Issues
 
 
 ***
 
 
-# 3. Files not being used
+## 2. Files and Descriptions
 
 
 ***
 
 
-# 4. VB code to C# code Conversion Tools
+## 3. Files not being used
 
 
 ***
 
 
-# 5. Codings Standards to be Used
+## 4. VB code to C# code Conversion Tools
 
 
 ***
 
 
-# 6. TODO, BUG or FIXME Comments
+## 5. Codings Standards to be Used
 
 
 ***
 
 
-# 7. Documented Codes 
+## 6. TODO, BUG or FIXME Comments
 
 
 ***
 
 
-# 8. Tracking Extension Ideas and New features
+## 7. Documented Codes 
+
+
+***
+
+
+## 8. Tracking Extension Ideas and New features
 
 
