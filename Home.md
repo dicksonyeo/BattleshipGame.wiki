@@ -30,6 +30,16 @@
 
 ## 3. Files not being used
 
+1. battleships/animations/splash.txt
+
+2. battleships/animations/startup.txt
+
+3. battleships/bundles/FileDialog.txt
+
+4. battleships/bundles/splash.txt
+
+5. battleships/panels/FileDialog.txt
+
 
 ***
 
