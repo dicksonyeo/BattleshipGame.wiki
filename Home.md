@@ -8,7 +8,7 @@
 
 - On the same screen, the two buttons to adjust the ships' position (horizontal and vertical) do not work well and this is a major functional issue. The ship will be positioned horizontally as default and can only be positioned vertically when down or up key are pressed. Same goes to the left and right keys as the ships will be placed back to horizontal position when they are clicked. 
 
--Sometimes when the 'play' button is clicked, there will be an error saying "Ship can't fit on board" while removing one of the ships on the board even if all ships are already placed properly on the board.
+- Sometimes when the 'play' button is clicked, there will be an error saying "Ship can't fit on board" while removing one of the ships on the board even if all ships are already placed properly on the board.
 
 - While playing the game, the number of shots will still increase even if the boxes that are already attacked are being clicked again.
 
