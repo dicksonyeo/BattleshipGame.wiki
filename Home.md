@@ -100,7 +100,7 @@
 - Handles the coding for each tile in the grid.
 
 26. TileView.vb
-- - An enumeration of each tile view.
+- An enumeration of each tile view.
 
 ***
 
