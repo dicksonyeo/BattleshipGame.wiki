@@ -151,8 +151,39 @@ Obvious comments can be found in the following files:
 ***
 
 
-## 7. Documented Codes 
+## 7. Documented Codes and Undocumented Codes
 
+### Files with documented codes
+
+1. DeploymentController.vb
+2. DiscoveryController.vb
+3. EndingGameController.vb
+4. GameController.vb
+5. GameResources.vb
+6. GameState.vb
+7. HighScoreController.vb
+8. MenuController.vb
+9. UtilityFunctions.vb
+10. AIHardPlayer.vb
+11. AIMediumPlayer.vb
+12. AIOption.vb
+13. AIPlayer.vb
+14. AttackResult.vb
+15. BattleShipsGame.vb
+16. Direction.vb
+17. ISeaGrid.vb
+18. Player.vb
+19. ResultOfAttack.vb
+20. SeaGrid.vb
+21. SeaGridAdapter.vb
+22. Ship.vb
+23. ShipName.vb
+24. Tile.vb
+25. TileView.vb
+
+### Files with undocumented codes
+
+1. GameLogic.vb
 
 ***
 
