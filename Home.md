@@ -1,4 +1,4 @@
-# Documentation of BattleshipGame program!
+# Documentation of BattleshipGame program
 
 ## 1. Functional Issues
 
