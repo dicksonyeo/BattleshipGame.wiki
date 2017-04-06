@@ -1,4 +1,4 @@
-# Welcome to the BattleshipGame wiki!
+# Documentation of BattleshipGame program!
 
 ## 1. Functional Issues
 
