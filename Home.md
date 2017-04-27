@@ -129,7 +129,7 @@ DeveloperFusion, allows user to convert from C# to VB and vice versa, and many o
 
 Code Translator: Code Translation from VB.NET <-> C# <-> Typescript <-> Java, similar like many other tools provided in the website.
 
-We decided to use Carlosag.net’s code translator which is similar to other tools convertor but Carlosag.net’s code translator is better due to the code translator website allowed user to upload their code file to the website.
+We decided to use Telerik code translator which is similar to other tools convertor but Telerik code translator is better due to the code translator website allowed user to upload their code file to the website.
 
 
 ## 5. Codings Standards to be Used
